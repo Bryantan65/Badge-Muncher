@@ -4,3 +4,5 @@ Badges to take
 Hello  Badge!!
 
 Pairing up..
+
+Merging request meets again
